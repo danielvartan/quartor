@@ -1,0 +1,61 @@
+# quartor
+
+## Overview
+
+`quartor` is an R package that provides a set of tools designed to
+facilitate the use of the [Quarto](https://quarto.org/) publishing
+system.
+
+## Installation
+
+You can install `quartor` using the
+[`remotes`](https://github.com/r-lib/remotes) package:
+
+``` r
+# install.packages("remotes")
+remotes::install_github("danielvartan/quartor")
+```
+
+## Usage
+
+`quartor` is equipped with several functions to help you with
+[Quarto](https://quarto.org/), like:
+
+- [`bbt_write_quarto_bib()`](https://danielvartan.github.io/quartor/reference/bbt_write_quarto_bib.html):
+  Scan citations and write a bibliography file for a whole R project.
+
+Please note that not all functions are documented. See the repository
+[`R` directory](https://github.com/danielvartan/quartor/tree/main/R) for
+additional functions.
+
+## License
+
+[![](https://img.shields.io/badge/license-GPLv3-bd0000.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
+``` text
+Copyright (C) 2025 Daniel Vartanian
+
+quartor is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program. If not, see <https://www.gnu.org/licenses/>.
+```
+
+## Contributing
+
+[![](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](https://www.contributor-covenant.org/version/3/0/code_of_conduct/)
+
+Contributions are always welcome! Whether you want to report bugs,
+suggest new features, or help improve the code or documentation, your
+input makes a difference.
+
+Before opening a new issue, please check the [issues
+tab](https://github.com/danielvartan/quartor/issues) to see if your
+topic has already been reported.
