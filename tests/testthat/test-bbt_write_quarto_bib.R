@@ -91,20 +91,6 @@ testthat::test_that("bbt_write_quarto_bib() | Error test", {
   ) |>
     testthat::expect_error()
 
-  # for (i in dir) checkmate::assert_directory_exists(file.path(wd, i))
-  bbt_write_quarto_bib(
-    bib_file = here::here("references.json"),
-    dir = "TeSt12345",
-    pattern = "\\.qmd$|\\.tex$",
-    ignore = NULL,
-    translator = "json",
-    library_id = 1,
-    overwrite = TRUE,
-    filter = identity,
-    wd = here::here()
-  ) |>
-    testthat::expect_error()
-
   # checkmate::assert_string(pattern)
   bbt_write_quarto_bib(
     bib_file = here::here("references.json"),

@@ -8,7 +8,7 @@
 \description{
 \if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
 
-Tools designed to facilitate the use of the Quarto publishing system.
+Tools designed to facilitate the use of the 'Quarto' \url{https://quarto.org} publishing system.
 }
 \seealso{
 Useful links:

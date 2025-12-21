@@ -1,18 +1,18 @@
-tabset_panel_var_dist <- function( #nolint
-    data, #nolint
-    cols,
-    col_labels = cols,
-    jitter = FALSE,
-    source = "Created by the author.",
-    heading = "###",
-    data_name = deparse(substitute(data)),
-    suffix = "",
-    root = ".",
-    qual_chart = TRUE,
-    summarytools = TRUE,
-    write = TRUE,
-    verbose = TRUE
-  ) {
+tabset_panel_var_dist <- function(
+  data,
+  cols,
+  col_labels = cols,
+  jitter = FALSE,
+  source = "Created by the author.",
+  heading = "###",
+  data_name = deparse(substitute(data)),
+  suffix = "",
+  root = ".",
+  qual_chart = TRUE,
+  summarytools = TRUE,
+  write = TRUE,
+  verbose = TRUE
+) {
   checkmate::assert_data_frame(data)
   checkmate::assert_character(cols, min.len = 1, any.missing = FALSE)
   checkmate::assert_subset(cols, names(data))
@@ -35,8 +35,12 @@ tabset_panel_var_dist <- function( #nolint
 
   suffix <- as.character(suffix)
 
-  if (!file.exists(here::here("qmd"))) dir.create(here::here("qmd"))
-  if (!suffix == "") suffix <- paste0("-", suffix)
+  if (!file.exists(here::here("qmd"))) {
+    dir.create(here::here("qmd"))
+  }
+  if (!suffix == "") {
+    suffix <- paste0("-", suffix)
+  }
 
   file <- here::here(
     "qmd",
@@ -63,8 +67,10 @@ tabset_panel_var_dist <- function( #nolint
       box_plot_caption <- glue::glue("Box plot of the `{cols[i]}` variable.")
     }
 
-    if (!is.numeric(data[[cols[i]]]) &&
-          !prettycheck::test_temporal(data[[cols[i]]])) {
+    if (
+      !is.numeric(data[[cols[i]]]) &&
+        !prettycheck::test_temporal(data[[cols[i]]])
+    ) {
       if (isTRUE(summarytools)) {
         freq_fun <- glue::glue(
           '
@@ -140,7 +146,6 @@ tabset_panel_var_dist <- function( #nolint
           )
         )
       }
-
     } else {
       if (isTRUE(summarytools)) {
         descr_fun <- glue::glue(
@@ -226,8 +231,10 @@ tabset_panel_var_dist <- function( #nolint
     if (!i == length(cols)) out <- c(out, "\n\n")
   }
 
-  out <- c(out, "\n::::") |>  paste0(collapse = "")
-  if (isTRUE(write)) out |> readr::write_lines(file)
+  out <- c(out, "\n::::") |> paste0(collapse = "")
+  if (isTRUE(write)) {
+    out |> readr::write_lines(file)
+  }
 
   if (isTRUE(verbose)) {
     include_string <- glue::glue(

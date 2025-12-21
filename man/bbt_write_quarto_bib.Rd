@@ -5,7 +5,7 @@
 \title{Scan citations and write a bibliography file for a whole R project}
 \usage{
 bbt_write_quarto_bib(
-  bib_file = here::here("references.json"),
+  bib_file = here::here("references.bib"),
   dir = c("", "qmd", "tex"),
   pattern = "\\\\.qmd$|\\\\.tex$",
   ignore = NULL,
@@ -17,53 +17,51 @@ bbt_write_quarto_bib(
 )
 }
 \arguments{
-\item{bib_file}{(Optional) A \code{\link[base:character]{character}} string with the
-path to the bibliography file (Default: \code{here::here("references.json")}).}
+\item{bib_file}{(optional) A \code{\link[base:character]{character}} string with the
+path to the bibliography file (default: \code{here::here("references.bib")}).}
 
-\item{dir}{(Optional) A \code{\link[base:character]{character}} vector indicating the
-directories to scan for citation keys (Default: \code{c("", "qmd", "tex")}).}
+\item{dir}{(optional) A \code{\link[base:character]{character}} vector indicating
+the directories to scan for citation keys (default: \code{c("", "qmd", "tex")}).}
 
-\item{pattern}{(Optional) A \code{\link[base:character]{character}} string with a
+\item{pattern}{(optional) A \code{\link[base:character]{character}} string with a
 regular expression to match files to scan for citation keys
-(Default: \code{"\\.qmd$|\\.tex$"}).}
+(default: \code{"\\\\.qmd$|\\\\.tex$"}).}
 
-\item{ignore}{(Optional) A \code{\link[base:character]{character}} string with a
+\item{ignore}{(optional) A \code{\link[base:character]{character}} string with a
 regular expression to match files to ignore when scanning for citation
-keys (Default: \code{NULL}).}
+keys (default: \code{NULL}).}
 
-\item{translator}{(Optional) A \code{\link[base:character]{character}} string with
-the name of the translator to use when writing the bibliography file.
-The available translators are: \code{json} (CSL-JSON), \code{biblatex}, \code{bibtex}
-(BibLaTeX), and \code{yaml} (CSL YAML). CSL-JSON is recommended if users are
-not specifically using a LaTeX citation processor. See
+\item{translator}{(optional) A \code{\link[base:character]{character}} string with
+the name of the translator to use when writing the bibliography file. The
+available translators are: \code{json} (CSL-JSON), \code{biblatex}, \code{bibtex}
+(BibLaTeX), and \code{yaml} (CSL YAML). See
 \code{\link[rbbt:bbt_write_bib]{bbt_write_bib()}} for more details
-(Default: \code{rbbt::bbt_guess_translator(bib_file)}).}
+(default: \code{rbbt::bbt_guess_translator(bib_file)}).}
 
-\item{library_id}{(Optional) A \code{\link[base:numeric]{numeric}} integer with the
+\item{library_id}{(optional) A \code{\link[base:numeric]{numeric}} integer with the
 Zotero library ID to use when writing the bibliography file.
 See \code{\link[rbbt:bbt_write_bib]{bbt_write_bib()}} for more details
-(Default: \code{getOption("rbbt.default.library_id", 1)}).}
+(default: \code{getOption("rbbt.default.library_id", 1)}).}
 
-\item{overwrite}{(Optional) A \code{\link[base:logical]{logical}} flag indicating
+\item{overwrite}{(optional) A \code{\link[base:logical]{logical}} flag indicating
 whether to overwrite the bibliography file if it already exists
-(Default: \code{TRUE}).}
+(default: \code{TRUE}).}
 
-\item{filter}{(Optional) A \code{\link[base:function]{function}} to filter the
+\item{filter}{(optional) A \code{\link[base:function]{function}} to filter the
 bibliography entries before writing the bibliography file. See
 \code{\link[rbbt:bbt_write_bib]{bbt_write_bib()}} for more details
-(Default: \code{identity}).}
+(default: \code{identity}).}
 
-\item{wd}{(Optional) A \code{\link[base:character]{character}} string with the path
-to the working directory (Default: \code{here::here()}).}
+\item{wd}{(optional) A \code{\link[base:character]{character}} string with the path
+to the working directory (default: \code{here::here()}).}
 }
 \value{
-An invisible \code{NULL}. This function is used for its side effect.
+An \link[base:invisible]{invisible} \code{NULL}. This function is used for
+its side effect.
 }
 \description{
-\ifelse{html}{\href{https://lifecycle.r-lib.org/articles/stages.html#maturing}{\figure{lifecycle-maturing.svg}{options: alt='[Maturing]'}}}{\strong{[Maturing]}}
-
 \code{bbt_write_quarto_bib()} write a bibliography file scanning all citation
-keys in a R project.
+keys in an R project.
 
 Different from \code{\link[rbbt:bbt_write_bib]{bbt_write_bib()}}, this function
 scans all files in a project directory and subdirectories for citation

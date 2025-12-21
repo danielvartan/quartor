@@ -32,6 +32,25 @@ bbt_detect_citations_chr <- function(text) {
   . <- NULL
   # nolint end
 
+  # fmt: skip
+  bbt_types <- c(
+    "article", "artwork", "audio", "bibnote", "book", "mvbook", "inbook",
+    "bookinbook", "suppbook", "booklet", "conference", "collection",
+    "mvcollection", "incollection", "suppcollection", "commentary", "dataset",
+    "electronic", "image", "inproceedings", "jurisdiction", "legislation",
+    "legal", "letter", "manual", "mastersthesis", "misc", "movie", "music",
+    "online", "patent", "performance", "periodical", "suppperiodical",
+    "phdthesis", "proceedings", "mvproceedings", "inproceedings", "reference",
+    "mvreference", "inreference", "report", "review", "set", "software",
+    "standard", "techreport", "thesis", "unpublished", "video", "xdata"
+  )
+
+  # fmt: skip
+  quarto_types <- c(
+    "cnj-", "cor-", "def-", "eq-", "exm-", "exr-", "fig-", "lem-", "lst-",
+    "prp-", "sec-", "tbl-", "thm-"
+  )
+
   pattern <-
     paste0(
       c(
@@ -59,5 +78,10 @@ bbt_detect_citations_chr <- function(text) {
     ) |>
     magrittr::extract2(1) |>
     magrittr::extract(, 1, drop = TRUE) |>
-    unique()
+    unique() %>%
+    magrittr::extract(!tolower(.) %in% bbt_types) |>
+    stringr::str_subset(
+      paste0("^", quarto_types, collapse = "|"),
+      negate = TRUE
+    )
 }
