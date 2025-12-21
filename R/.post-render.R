@@ -1,31 +1,31 @@
-# library(beepr)
-# library(cffr)
-# library(codemetar)
-# library(groomr) # github.com/danielvartan/groomr
-# library(here)
-# library(readr)
-# library(rutils) # github.com/danielvartan/rutils
-# library(stringr)
+# Load Packages -----
 
-# Remove empty lines from `README.md` -----
+library(beepr)
+library(cffr)
+library(codemetar)
+library(groomr) # github.com/danielvartan/groomr
+library(here)
+library(rutils) # github.com/danielvartan/rutils
 
-groomr::remove_blank_line_dups(here::here("README.md"))
+# Remove Empty Lines from `README.md` -----
 
-# Update package versions in `DESCRIPTION` -----
+here("README.md") |> remove_blank_line_dups()
 
-rutils::update_pkg_versions()
+# Update Package Versions in `DESCRIPTION` -----
 
-# Update package year in `LICENSE`, `LICENSE.md`, and `inst/CITATION` -----
+update_pkg_versions()
 
-rutils::update_pkg_year()
+# Update Package Year in `LICENSE` and `inst/CITATION` -----
+
+here("inst", "CITATION") |> update_pkg_year()
 
 # Update `cffr` and `codemeta` -----
 
-cffr::cff_write()
-codemetar::write_codemeta()
+cff_write()
+write_codemeta()
 
-# Check if the script ran successfully -----
+# Check If the Script Ran Successfully -----
 
-beepr::beep(1)
+beep(1)
 
 Sys.sleep(3)
