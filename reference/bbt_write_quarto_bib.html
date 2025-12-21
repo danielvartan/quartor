@@ -5,14 +5,12 @@
       fontURL: "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/output/chtml/fonts/woff-v2"
     }
   };
-</script><script src="../lightswitch.js"></script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/Poppins-0.4.10/font.css" rel="stylesheet"><link href="../deps/Source_Sans_Pro-0.4.10/font.css" rel="stylesheet"><link href="../deps/Source_Code_Pro-0.4.10/font.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Scan citations and write a bibliography file for a whole R project — bbt_write_quarto_bib"><meta name="description" content="
-bbt_write_quarto_bib() write a bibliography file scanning all citation
-keys in a R project.
+</script><script src="../lightswitch.js"></script><script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet"><script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/Poppins-0.4.10/font.css" rel="stylesheet"><link href="../deps/Source_Sans_Pro-0.4.10/font.css" rel="stylesheet"><link href="../deps/Source_Code_Pro-0.4.10/font.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"><link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"><script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Scan citations and write a bibliography file for a whole R project — bbt_write_quarto_bib"><meta name="description" content="bbt_write_quarto_bib() write a bibliography file scanning all citation
+keys in an R project.
 Different from bbt_write_bib(), this function
 scans all files in a project directory and subdirectories for citation
-keys, ensuring that all citations are included in the bibliography file."><meta property="og:description" content="
-bbt_write_quarto_bib() write a bibliography file scanning all citation
-keys in a R project.
+keys, ensuring that all citations are included in the bibliography file."><meta property="og:description" content="bbt_write_quarto_bib() write a bibliography file scanning all citation
+keys in an R project.
 Different from bbt_write_bib(), this function
 scans all files in a project directory and subdirectories for citation
 keys, ensuring that all citations are included in the bibliography file."><meta property="og:image" content="https://danielvartan.github.io/quartor/reference/figures/og-image.png"><meta property="og:image:alt" content="quartor"></head><body>
@@ -55,9 +53,8 @@ keys, ensuring that all citations are included in the bibliography file."><meta 
     </div>
 
     <div class="ref-description section level2">
-    <p><a href="https://lifecycle.r-lib.org/articles/stages.html#maturing" class="external-link"><img src="figures/lifecycle-maturing.svg" alt="[Maturing]"></a></p>
-<p><code>bbt_write_quarto_bib()</code> write a bibliography file scanning all citation
-keys in a R project.</p>
+    <p><code>bbt_write_quarto_bib()</code> write a bibliography file scanning all citation
+keys in an R project.</p>
 <p>Different from <code><a href="https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html" class="external-link">bbt_write_bib()</a></code>, this function
 scans all files in a project directory and subdirectories for citation
 keys, ensuring that all citations are included in the bibliography file.</p>
@@ -66,7 +63,7 @@ keys, ensuring that all citations are included in the bibliography file.</p>
     <div class="section level2">
     <h2 id="ref-usage">Usage<a class="anchor" aria-label="anchor" href="#ref-usage"></a></h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span><span class="fu">bbt_write_quarto_bib</span><span class="op">(</span></span>
-<span>  bib_file <span class="op">=</span> <span class="fu">here</span><span class="fu">::</span><span class="fu"><a href="https://here.r-lib.org/reference/here.html" class="external-link">here</a></span><span class="op">(</span><span class="st">"references.json"</span><span class="op">)</span>,</span>
+<span>  bib_file <span class="op">=</span> <span class="fu">here</span><span class="fu">::</span><span class="fu"><a href="https://here.r-lib.org/reference/here.html" class="external-link">here</a></span><span class="op">(</span><span class="st">"references.bib"</span><span class="op">)</span>,</span>
 <span>  dir <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">""</span>, <span class="st">"qmd"</span>, <span class="st">"tex"</span><span class="op">)</span>,</span>
 <span>  pattern <span class="op">=</span> <span class="st">"\\.qmd$|\\.tex$"</span>,</span>
 <span>  ignore <span class="op">=</span> <span class="cn">NULL</span>,</span>
@@ -83,65 +80,65 @@ keys, ensuring that all citations are included in the bibliography file.</p>
 
 
 <dl><dt id="arg-bib-file">bib_file<a class="anchor" aria-label="anchor" href="#arg-bib-file"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with the
-path to the bibliography file (Default: <code>here::here("references.json")</code>).</p></dd>
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with the
+path to the bibliography file (default: <code>here::here("references.bib")</code>).</p></dd>
 
 
 <dt id="arg-dir">dir<a class="anchor" aria-label="anchor" href="#arg-dir"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> vector indicating the
-directories to scan for citation keys (Default: <code>c("", "qmd", "tex")</code>).</p></dd>
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> vector indicating
+the directories to scan for citation keys (default: <code>c("", "qmd", "tex")</code>).</p></dd>
 
 
 <dt id="arg-pattern">pattern<a class="anchor" aria-label="anchor" href="#arg-pattern"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with a
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with a
 regular expression to match files to scan for citation keys
-(Default: <code>"\.qmd$|\.tex$"</code>).</p></dd>
+(default: <code>"\\.qmd$|\\.tex$"</code>).</p></dd>
 
 
 <dt id="arg-ignore">ignore<a class="anchor" aria-label="anchor" href="#arg-ignore"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with a
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with a
 regular expression to match files to ignore when scanning for citation
-keys (Default: <code>NULL</code>).</p></dd>
+keys (default: <code>NULL</code>).</p></dd>
 
 
 <dt id="arg-translator">translator<a class="anchor" aria-label="anchor" href="#arg-translator"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with
-the name of the translator to use when writing the bibliography file.
-The available translators are: <code>json</code> (CSL-JSON), <code>biblatex</code>, <code>bibtex</code>
-(BibLaTeX), and <code>yaml</code> (CSL YAML). CSL-JSON is recommended if users are
-not specifically using a LaTeX citation processor. See
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with
+the name of the translator to use when writing the bibliography file. The
+available translators are: <code>json</code> (CSL-JSON), <code>biblatex</code>, <code>bibtex</code>
+(BibLaTeX), and <code>yaml</code> (CSL YAML). See
 <code><a href="https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html" class="external-link">bbt_write_bib()</a></code> for more details
-(Default: <code>rbbt::bbt_guess_translator(bib_file)</code>).</p></dd>
+(default: <code>rbbt::bbt_guess_translator(bib_file)</code>).</p></dd>
 
 
 <dt id="arg-library-id">library_id<a class="anchor" aria-label="anchor" href="#arg-library-id"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/numeric.html" class="external-link">numeric</a></code> integer with the
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/numeric.html" class="external-link">numeric</a></code> integer with the
 Zotero library ID to use when writing the bibliography file.
 See <code><a href="https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html" class="external-link">bbt_write_bib()</a></code> for more details
-(Default: <code>getOption("rbbt.default.library_id", 1)</code>).</p></dd>
+(default: <code>getOption("rbbt.default.library_id", 1)</code>).</p></dd>
 
 
 <dt id="arg-overwrite">overwrite<a class="anchor" aria-label="anchor" href="#arg-overwrite"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/logical.html" class="external-link">logical</a></code> flag indicating
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/logical.html" class="external-link">logical</a></code> flag indicating
 whether to overwrite the bibliography file if it already exists
-(Default: <code>TRUE</code>).</p></dd>
+(default: <code>TRUE</code>).</p></dd>
 
 
 <dt id="arg-filter">filter<a class="anchor" aria-label="anchor" href="#arg-filter"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/function.html" class="external-link">function</a></code> to filter the
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/function.html" class="external-link">function</a></code> to filter the
 bibliography entries before writing the bibliography file. See
 <code><a href="https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html" class="external-link">bbt_write_bib()</a></code> for more details
-(Default: <code>identity</code>).</p></dd>
+(default: <code>identity</code>).</p></dd>
 
 
 <dt id="arg-wd">wd<a class="anchor" aria-label="anchor" href="#arg-wd"></a></dt>
-<dd><p>(Optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with the path
-to the working directory (Default: <code><a href="https://here.r-lib.org/reference/here.html" class="external-link">here::here()</a></code>).</p></dd>
+<dd><p>(optional) A <code><a href="https://rdrr.io/r/base/character.html" class="external-link">character</a></code> string with the path
+to the working directory (default: <code><a href="https://here.r-lib.org/reference/here.html" class="external-link">here::here()</a></code>).</p></dd>
 
 </dl></div>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
-    <p>An invisible <code>NULL</code>. This function is used for its side effect.</p>
+    <p>An <a href="https://rdrr.io/r/base/invisible.html" class="external-link">invisible</a> <code>NULL</code>. This function is used for
+its side effect.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>

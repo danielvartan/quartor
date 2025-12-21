@@ -1,9 +1,7 @@
 # Scan citations and write a bibliography file for a whole R project
 
-**\[maturing\]**
-
 `bbt_write_quarto_bib()` write a bibliography file scanning all citation
-keys in a R project.
+keys in an R project.
 
 Different from
 [`bbt_write_bib()`](https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html),
@@ -15,7 +13,7 @@ bibliography file.
 
 ``` r
 bbt_write_quarto_bib(
-  bib_file = here::here("references.json"),
+  bib_file = here::here("references.bib"),
   dir = c("", "qmd", "tex"),
   pattern = "\\.qmd$|\\.tex$",
   ignore = NULL,
@@ -31,70 +29,69 @@ bbt_write_quarto_bib(
 
 - bib_file:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
-  string with the path to the bibliography file (Default:
-  `here::here("references.json")`).
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
+  string with the path to the bibliography file (default:
+  `here::here("references.bib")`).
 
 - dir:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
-  vector indicating the directories to scan for citation keys (Default:
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
+  vector indicating the directories to scan for citation keys (default:
   `c("", "qmd", "tex")`).
 
 - pattern:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
   string with a regular expression to match files to scan for citation
-  keys (Default: `"\.qmd$|\.tex$"`).
+  keys (default: `"\\.qmd$|\\.tex$"`).
 
 - ignore:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
   string with a regular expression to match files to ignore when
-  scanning for citation keys (Default: `NULL`).
+  scanning for citation keys (default: `NULL`).
 
 - translator:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
   string with the name of the translator to use when writing the
   bibliography file. The available translators are: `json` (CSL-JSON),
-  `biblatex`, `bibtex` (BibLaTeX), and `yaml` (CSL YAML). CSL-JSON is
-  recommended if users are not specifically using a LaTeX citation
-  processor. See
+  `biblatex`, `bibtex` (BibLaTeX), and `yaml` (CSL YAML). See
   [`bbt_write_bib()`](https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html)
-  for more details (Default: `rbbt::bbt_guess_translator(bib_file)`).
+  for more details (default: `rbbt::bbt_guess_translator(bib_file)`).
 
 - library_id:
 
-  (Optional) A [`numeric`](https://rdrr.io/r/base/numeric.html) integer
+  (optional) A [`numeric`](https://rdrr.io/r/base/numeric.html) integer
   with the Zotero library ID to use when writing the bibliography file.
   See
   [`bbt_write_bib()`](https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html)
-  for more details (Default: `getOption("rbbt.default.library_id", 1)`).
+  for more details (default: `getOption("rbbt.default.library_id", 1)`).
 
 - overwrite:
 
-  (Optional) A [`logical`](https://rdrr.io/r/base/logical.html) flag
+  (optional) A [`logical`](https://rdrr.io/r/base/logical.html) flag
   indicating whether to overwrite the bibliography file if it already
-  exists (Default: `TRUE`).
+  exists (default: `TRUE`).
 
 - filter:
 
-  (Optional) A [`function`](https://rdrr.io/r/base/function.html) to
+  (optional) A [`function`](https://rdrr.io/r/base/function.html) to
   filter the bibliography entries before writing the bibliography file.
   See
   [`bbt_write_bib()`](https://rdrr.io/pkg/rbbt/man/bbt_write_bib.html)
-  for more details (Default: `identity`).
+  for more details (default: `identity`).
 
 - wd:
 
-  (Optional) A [`character`](https://rdrr.io/r/base/character.html)
-  string with the path to the working directory (Default:
+  (optional) A [`character`](https://rdrr.io/r/base/character.html)
+  string with the path to the working directory (default:
   [`here::here()`](https://here.r-lib.org/reference/here.html)).
 
 ## Value
 
-An invisible `NULL`. This function is used for its side effect.
+An [invisible](https://rdrr.io/r/base/invisible.html) `NULL`. This
+function is used for its side effect.
 
 ## Details
 

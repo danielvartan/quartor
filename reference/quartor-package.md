@@ -1,6 +1,7 @@
 # quartor: Quarto Tools
 
-Tools designed to facilitate the use of the Quarto publishing system.
+Tools designed to facilitate the use of the 'Quarto'
+<https://quarto.org> publishing system.
 
 ## See also
 
