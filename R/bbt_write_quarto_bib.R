@@ -1,9 +1,9 @@
-#' Scan citations and write a bibliography file for a whole R project
+#' Scan citations and write a bibliography file for a whole Quarto project
 #'
 #' @description
 #'
 #' `bbt_write_quarto_bib()` write a bibliography file scanning all citation
-#' keys in an R project.
+#' keys in a Quarto project.
 #'
 #' Different from [`bbt_write_bib()`][rbbt::bbt_write_bib()], this function
 #' scans all files in a project directory and subdirectories for citation

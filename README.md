@@ -1,4 +1,4 @@
-# quartor <a href = "https://danielvartan.github.io/brandr/"><img src = "man/figures/logo.png" align="right" width="120" /></a>
+# quartor <a href = "https://danielvartan.github.io/quartor/"><img src = "man/figures/logo.png" align="right" width="120" /></a>
 
 <!-- quarto render -->
 
@@ -17,9 +17,8 @@ Conduct](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](ht
 
 ## Overview
 
-`quartor` is an R package that provides a set of tools designed to
-facilitate the use of the [Quarto](https://quarto.org/) publishing
-system.
+`quartor` is an R package that provides tools to facilitate working with
+the [Quarto](https://quarto.org/) publishing system.
 
 ## Installation
 
@@ -37,7 +36,10 @@ remotes::install_github("danielvartan/quartor")
 [Quarto](https://quarto.org/), like:
 
 - [`bbt_write_quarto_bib()`](https://danielvartan.github.io/quartor/reference/bbt_write_quarto_bib.html):
-  Scan citations and write a bibliography file for a whole R project.
+  Scan citations and write a bibliography file for a whole Quarto
+  project.
+- [`clean_quarto_render()`](https://danielvartan.github.io/quartor/reference/clean_quarto_render.html):
+  Clean Quarto render artifacts.
 
 Please note that not all functions are documented. See the repository
 [`R` directory](https://github.com/danielvartan/quartor/tree/main/R) for
@@ -48,7 +50,7 @@ additional functions.
 [![](https://img.shields.io/badge/license-GPLv3-bd0000.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 ``` text
-Copyright (C) 2025 Daniel Vartanian
+Copyright (C) 2026 Daniel Vartanian
 
 quartor is free software: you can redistribute it and/or modify it under the
 terms of the GNU General Public License as published by the Free Software

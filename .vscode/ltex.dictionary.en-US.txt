@@ -1,8 +1,0 @@
-quartor
-beepr
-cffr
-codemetar
-groomr
-rutils
-Codecov
-danielvartan

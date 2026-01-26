@@ -2,7 +2,7 @@
 % Please edit documentation in R/bbt_write_quarto_bib.R
 \name{bbt_write_quarto_bib}
 \alias{bbt_write_quarto_bib}
-\title{Scan citations and write a bibliography file for a whole R project}
+\title{Scan citations and write a bibliography file for a whole Quarto project}
 \usage{
 bbt_write_quarto_bib(
   bib_file = here::here("references.bib"),
@@ -61,7 +61,7 @@ its side effect.
 }
 \description{
 \code{bbt_write_quarto_bib()} write a bibliography file scanning all citation
-keys in an R project.
+keys in a Quarto project.
 
 Different from \code{\link[rbbt:bbt_write_bib]{bbt_write_bib()}}, this function
 scans all files in a project directory and subdirectories for citation

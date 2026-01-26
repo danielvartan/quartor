@@ -8,7 +8,7 @@ message: 'To cite package "quartor" in publications use:'
 type: software
 license: GPL-3.0-or-later
 title: 'quartor: Quarto Tools'
-version: 0.0.0.9000
+version: 0.1.0.9000
 identifiers:
 - type: url
   value: https://github.com/danielvartan/quartor/
@@ -27,7 +27,7 @@ preferred-citation:
     given-names: Daniel
     email: danielvartan@proton.me
     orcid: https://orcid.org/0000-0001-7782-759X
-  year: '2025'
+  year: '2026'
   url: https://danielvartan.github.io/quartor
   notes: R package
 repository-code: https://github.com/danielvartan/quartor/issues/
@@ -47,7 +47,7 @@ references:
   institution:
     name: R Foundation for Statistical Computing
     address: Vienna, Austria
-  year: '2025'
+  year: '2026'
   version: '>= 4.4'
 - type: software
   title: checkmate
@@ -60,7 +60,7 @@ references:
     given-names: Michel
     email: michellang@gmail.com
     orcid: https://orcid.org/0000-0001-9754-0393
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.checkmate
   version: '>= 2.3.3'
 - type: software
@@ -73,7 +73,7 @@ references:
   - family-names: Csárdi
     given-names: Gábor
     email: gabor@posit.co
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.cli
   version: '>= 3.6.5'
 - type: software
@@ -87,9 +87,9 @@ references:
     given-names: Matthew
     email: matthew.d.lincoln@gmail.com
     orcid: https://orcid.org/0000-0002-4387-3384
+  year: '2026'
   doi: 10.32614/CRAN.package.clipr
   version: '>= 0.8.0'
-  year: '2025'
 - type: software
   title: dplyr
   abstract: 'dplyr: A Grammar of Data Manipulation'
@@ -113,7 +113,7 @@ references:
     given-names: Davis
     email: davis@posit.co
     orcid: https://orcid.org/0000-0003-4777-038X
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.dplyr
   version: '>= 1.1.4'
 - type: software
@@ -130,7 +130,7 @@ references:
     given-names: Jennifer
     email: jenny@posit.co
     orcid: https://orcid.org/0000-0002-6983-2759
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.glue
   version: '>= 1.8.0'
 - type: software
@@ -144,7 +144,7 @@ references:
     given-names: Kirill
     email: kirill@cynkra.com
     orcid: https://orcid.org/0000-0002-1416-3412
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.here
   version: '>= 1.0.2'
 - type: software
@@ -162,7 +162,7 @@ references:
   - family-names: Csárdi
     given-names: Gábor
     email: csardi.gabor@gmail.com
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.fs
   version: '>= 1.6.6'
 - type: software
@@ -179,9 +179,9 @@ references:
     given-names: Hadley
     email: hadley@posit.co
     orcid: https://orcid.org/0000-0003-4757-117X
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.lifecycle
-  version: '>= 1.0.4'
+  version: '>= 1.0.5'
 - type: software
   title: magrittr
   abstract: 'magrittr: A Forward-Pipe Operator for R'
@@ -195,7 +195,7 @@ references:
   - family-names: Wickham
     given-names: Hadley
     email: hadley@posit.co
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.magrittr
   version: '>= 2.0.4'
 - type: software
@@ -208,12 +208,13 @@ references:
   - family-names: Kuhn
     given-names: Max
     email: max@posit.co
+    orcid: https://orcid.org/0000-0003-2402-136X
   - family-names: Vaughan
     given-names: Davis
     email: davis@posit.co
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.parsnip
-  version: '>= 1.3.3'
+  version: '>= 1.4.1'
 - type: software
   title: prettycheck
   abstract: 'prettycheck: Pretty assertive programming'
@@ -224,7 +225,7 @@ references:
     given-names: Daniel
     email: danvartan@gmail.com
     orcid: https://orcid.org/0000-0001-7782-759X
-  year: '2025'
+  year: '2026'
 - type: software
   title: quarto
   abstract: 'quarto: R Interface to ''Quarto'' Markdown Publishing System'
@@ -240,7 +241,7 @@ references:
     given-names: Christophe
     email: cderv@posit.co
     orcid: https://orcid.org/0000-0003-4474-2498
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.quarto
   version: '>= 1.5.1'
 - type: software
@@ -255,7 +256,7 @@ references:
   - family-names: Wiernik
     given-names: Brenton M.
     email: brenton@wiernik.org
-  year: '2025'
+  year: '2026'
 - type: software
   title: readr
   abstract: 'readr: Read Rectangular Text Data'
@@ -272,7 +273,7 @@ references:
     given-names: Jennifer
     email: jenny@posit.co
     orcid: https://orcid.org/0000-0002-6983-2759
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.readr
   version: '>= 2.1.6'
 - type: software
@@ -317,7 +318,7 @@ references:
     given-names: Richard
     email: rich@posit.co
     orcid: https://orcid.org/0000-0003-3925-190X
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.rmarkdown
   version: '>= 2.30'
 - type: software
@@ -334,7 +335,7 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.hester@rstudio.com
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.spelling
   version: '>= 2.3.2'
 - type: software
@@ -346,7 +347,7 @@ references:
   institution:
     name: R Foundation for Statistical Computing
     address: Vienna, Austria
-  year: '2025'
+  year: '2026'
   version: '>= 4.4'
 - type: software
   title: stringr
@@ -358,46 +359,23 @@ references:
   - family-names: Wickham
     given-names: Hadley
     email: hadley@posit.co
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.stringr
   version: '>= 1.6.0'
 - type: software
   title: yaml
   abstract: 'yaml: Methods to Convert R Data to YAML and Back'
   notes: Imports
-  url: https://github.com/vubiostat/r-yaml/
+  url: https://yaml.r-lib.org
   repository: https://CRAN.R-project.org/package=yaml
   authors:
-  - family-names: Garbett
-    given-names: Shawn P
   - family-names: Stephens
     given-names: Jeremy
   - family-names: Simonov
     given-names: Kirill
-  - family-names: Xie
-    given-names: Yihui
-  - family-names: Dong
-    given-names: Zhuoer
-  - family-names: Wickham
-    given-names: Hadley
-  - family-names: Horner
-    given-names: Jeffrey
-  - name: reikoch
-  - family-names: Beasley
-    given-names: Will
-  - family-names: O'Connor
-    given-names: Brendan
-  - family-names: Warnes
-    given-names: Gregory R.
-  - family-names: Quinn
-    given-names: Michael
-  - family-names: Kamvar
-    given-names: Zhian N.
-  - family-names: Gao
-    given-names: Charlie
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.yaml
-  version: '>= 2.3.10'
+  version: '>= 2.3.12'
 - type: software
   title: bslib
   abstract: 'bslib: Custom ''Bootstrap'' ''Sass'' Themes for ''shiny'' and ''rmarkdown'''
@@ -416,7 +394,7 @@ references:
     given-names: Garrick
     email: garrick@posit.co
     orcid: https://orcid.org/0000-0002-7111-0077
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.bslib
   version: '>= 0.9.0'
 - type: software
@@ -429,7 +407,7 @@ references:
   - family-names: Hester
     given-names: Jim
     email: james.f.hester@gmail.com
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.covr
   version: '>= 3.6.5'
 - type: software
@@ -443,9 +421,9 @@ references:
     given-names: Yihui
     email: xie@yihui.name
     orcid: https://orcid.org/0000-0003-0645-5666
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.knitr
-  version: '>= 1.50'
+  version: '>= 1.51'
 - type: software
   title: plotr
   abstract: 'plotr: Plots Made Easy'
@@ -456,7 +434,7 @@ references:
     given-names: Daniel
     email: danvartan@gmail.com
     orcid: https://orcid.org/0000-0001-7782-759X
-  year: '2025'
+  year: '2026'
 - type: software
   title: testthat
   abstract: 'testthat: Unit Testing for R'
@@ -467,7 +445,7 @@ references:
   - family-names: Wickham
     given-names: Hadley
     email: hadley@posit.co
-  year: '2025'
+  year: '2026'
   doi: 10.32614/CRAN.package.testthat
-  version: '>= 3.3.0'
+  version: '>= 3.3.2'
 

@@ -1,6 +1,6 @@
 Package: quartor
 Title: Quarto Tools
-Version: 0.0.0.9000
+Version: 0.1.0.9000
 Authors@R: c(
         person(
             given = "Daniel",
@@ -26,9 +26,9 @@ Imports:
     glue (>= 1.8.0),
     here (>= 1.0.2),
     fs (>= 1.6.6),
-    lifecycle (>= 1.0.4),
+    lifecycle (>= 1.0.5),
     magrittr (>= 2.0.4),
-    parsnip (>= 1.3.3),
+    parsnip (>= 1.4.1),
     prettycheck,
     quarto (>= 1.5.1),
     rbbt,
@@ -37,13 +37,13 @@ Imports:
     spelling (>= 2.3.2),
     stats (>= 4.4),
     stringr (>= 1.6.0),
-    yaml (>= 2.3.10)
+    yaml (>= 2.3.12)
 Suggests:
     bslib (>= 0.9.0),
     covr (>= 3.6.5),
-    knitr (>= 1.50),
+    knitr (>= 1.51),
     plotr,
-    testthat (>= 3.3.0)
+    testthat (>= 3.3.2)
 Remotes:
     github::danielvartan/plotr,
     github::danielvartan/prettycheck,

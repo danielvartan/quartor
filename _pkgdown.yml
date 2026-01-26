@@ -31,12 +31,6 @@ navbar:
     articles: ~
 
 reference:
-- title: Zotero
-  contents:
-  # - bbt_detect_citations
-  # - bbt_scan_citation_keys
-  - bbt_write_quarto_bib
-
 # reference:
 # - title: Spell Check
 #   contents:
@@ -49,16 +43,23 @@ reference:
 #   contents:
 #   - checK_missing_dollar_sign
 
-# - title: Replace
-#   contents:
+- title: Replace
+  contents:
 #   - apply_on_value_between_tags
-#   - get_value_between_tags
-#   - swap_value_between_files
-#   - swap_value_between_tags
+  - get_value_between_tags
+  - swap_value_between_files
+  - swap_value_between_tags
 
-# - title: Utilities
-#   contents:
+- title: Zotero
+  contents:
+  # - bbt_detect_citations
+  # - bbt_scan_citation_keys
+  - bbt_write_quarto_bib
+
+- title: Utilities
+  contents:
 #   - add_env_var
+  - clean_quarto_render
 #   - list_quarto_files
 #   - object_pandoc_render
 #   - object_quarto_render
