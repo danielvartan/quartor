@@ -1,0 +1,15 @@
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://danielvartan.github.io/quartor/dev/CODE_OF_CONDUCT.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/LICENSE.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/authors.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/index.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/news/index.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/bbt_write_quarto_bib.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/clean_quarto_render.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/get_value_between_tags.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/index.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/quartor-package.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/swap_value_between_files.html</loc></url>
+<url><loc>https://danielvartan.github.io/quartor/dev/reference/swap_value_between_tags.html</loc></url>
+</urlset>
+
