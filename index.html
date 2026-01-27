@@ -38,7 +38,7 @@
 
     <a class="navbar-brand me-2" href="index.html">quartor</a>
 
-    <small class="nav-text text-warning me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.0.0.9000</small>
+    <small class="nav-text text-warning me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Unreleased version">0.1.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -82,7 +82,7 @@
 <div class="section level2">
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
-<p><code>quartor</code> is an R package that provides a set of tools designed to facilitate the use of the <a href="https://quarto.org/" class="external-link">Quarto</a> publishing system.</p>
+<p><code>quartor</code> is an R package that provides tools to facilitate working with the <a href="https://quarto.org/" class="external-link">Quarto</a> publishing system.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -98,15 +98,44 @@
 <p><code>quartor</code> is equipped with several functions to help you with <a href="https://quarto.org/" class="external-link">Quarto</a>, like:</p>
 <ul>
 <li>
-<a href="https://danielvartan.github.io/quartor/reference/bbt_write_quarto_bib.html"><code>bbt_write_quarto_bib()</code></a>: Scan citations and write a bibliography file for a whole R project.</li>
+<a href="https://danielvartan.github.io/quartor/reference/bbt_write_quarto_bib.html"><code>bbt_write_quarto_bib()</code></a>: Scan citations and write a bibliography file for a whole Quarto project.</li>
+<li>
+<a href="https://danielvartan.github.io/quartor/reference/get_value_between_tags.html"><code>get_value_between_tags()</code></a>: Extract the value located between specified begin and end tags within a character vector or a file.</li>
+<li>
+<a href="https://danielvartan.github.io/quartor/reference/swap_value_between_tags.html"><code>swap_value_between_tags()</code></a>: Swap the values located between specified begin and end tags within a character vector or a file.</li>
+<li>
+<a href="https://danielvartan.github.io/quartor/reference/swap_value_between_files.html"><code>swap_value_between_files()</code></a>: Swaps the values located between specified begin and end tags within a source file and a target file.</li>
+<li>
+<a href="https://danielvartan.github.io/quartor/reference/clean_quarto_render.html"><code>clean_quarto_render()</code></a>: Clean Quarto render artifacts.</li>
 </ul>
 <p>Please note that not all functions are documented. See the repository <a href="https://github.com/danielvartan/quartor/tree/main/R" class="external-link"><code>R</code> directory</a> for additional functions.</p>
+</div>
+<div class="section level2">
+<h2 id="citation">Citation<a class="anchor" aria-label="anchor" href="#citation"></a>
+</h2>
+<p>If you use this package in your work, please cite it to acknowledge the effort put into its development and maintenance. Your citation helps support its continued improvement.</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/citation.html" class="external-link">citation</a></span><span class="op">(</span><span class="st">"quartor"</span><span class="op">)</span></span>
+<span><span class="co">#&gt; To cite quartor in publications use:</span></span>
+<span><span class="co">#&gt; </span></span>
+<span><span class="co">#&gt;   Vartanian, D. (2026). quartor: Tools for the Quarto publishing</span></span>
+<span><span class="co">#&gt;   system. https://danielvartan.github.io/quartor</span></span>
+<span><span class="co">#&gt; </span></span>
+<span><span class="co">#&gt; A BibTeX entry for LaTeX users is</span></span>
+<span><span class="co">#&gt; </span></span>
+<span><span class="co">#&gt;   @Misc{,</span></span>
+<span><span class="co">#&gt;     title = {quartor: Tools for the Quarto publishing system},</span></span>
+<span><span class="co">#&gt;     author = {Daniel Vartanian},</span></span>
+<span><span class="co">#&gt;     year = {2026},</span></span>
+<span><span class="co">#&gt;     url = {https://danielvartan.github.io/quartor},</span></span>
+<span><span class="co">#&gt;     note = {R package},</span></span>
+<span><span class="co">#&gt;   }</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="license">License<a class="anchor" aria-label="anchor" href="#license"></a>
 </h2>
 <p><a href="https://www.gnu.org/licenses/gpl-3.0" class="external-link"><img src="https://img.shields.io/badge/license-GPLv3-bd0000.svg"></a></p>
-<pre class="text"><code>Copyright (C) 2025 Daniel Vartanian
+<pre class="text"><code>Copyright (C) 2026 Daniel Vartanian
 
 quartor is free software: you can redistribute it and/or modify it under the
 terms of the GNU General Public License as published by the Free Software

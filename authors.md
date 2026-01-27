@@ -11,13 +11,13 @@
 Source:
 [`inst/CITATION`](https://github.com/danielvartan/quartor/blob/main/inst/CITATION)
 
-Vartanian, D. (2025). quartor: Tools for the Quarto publishing system.
+Vartanian, D. (2026). quartor: Tools for the Quarto publishing system.
 https://danielvartan.github.io/quartor
 
     @Misc{,
       title = {quartor: Tools for the Quarto publishing system},
       author = {Daniel Vartanian},
-      year = {2025},
+      year = {2026},
       url = {https://danielvartan.github.io/quartor},
       note = {R package},
     }
