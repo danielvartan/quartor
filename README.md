@@ -38,12 +38,45 @@ remotes::install_github("danielvartan/quartor")
 - [`bbt_write_quarto_bib()`](https://danielvartan.github.io/quartor/reference/bbt_write_quarto_bib.html):
   Scan citations and write a bibliography file for a whole Quarto
   project.
+- [`get_value_between_tags()`](https://danielvartan.github.io/quartor/reference/get_value_between_tags.html):
+  Extract the value located between specified begin and end tags within
+  a character vector or a file.
+- [`swap_value_between_tags()`](https://danielvartan.github.io/quartor/reference/swap_value_between_tags.html):
+  Swap the values located between specified begin and end tags within a
+  character vector or a file.
+- [`swap_value_between_files()`](https://danielvartan.github.io/quartor/reference/swap_value_between_files.html):
+  Swaps the values located between specified begin and end tags within a
+  source file and a target file.
 - [`clean_quarto_render()`](https://danielvartan.github.io/quartor/reference/clean_quarto_render.html):
   Clean Quarto render artifacts.
 
 Please note that not all functions are documented. See the repository
 [`R` directory](https://github.com/danielvartan/quartor/tree/main/R) for
 additional functions.
+
+## Citation
+
+If you use this package in your work, please cite it to acknowledge the
+effort put into its development and maintenance. Your citation helps
+support its continued improvement.
+
+``` r
+citation("quartor")
+#> To cite quartor in publications use:
+#> 
+#>   Vartanian, D. (2026). quartor: Tools for the Quarto publishing
+#>   system. https://danielvartan.github.io/quartor
+#> 
+#> A BibTeX entry for LaTeX users is
+#> 
+#>   @Misc{,
+#>     title = {quartor: Tools for the Quarto publishing system},
+#>     author = {Daniel Vartanian},
+#>     year = {2026},
+#>     url = {https://danielvartan.github.io/quartor},
+#>     note = {R package},
+#>   }
+```
 
 ## License
 

@@ -58,6 +58,19 @@
     },
     {
       "@type": "SoftwareApplication",
+      "identifier": "brandr",
+      "name": "brandr",
+      "version": ">= 0.1.0",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=brandr"
+    },
+    {
+      "@type": "SoftwareApplication",
       "identifier": "covr",
       "name": "covr",
       "version": ">= 3.6.5",
@@ -84,9 +97,16 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "plotr",
-      "name": "plotr",
-      "sameAs": "https://github.com/danielvartan/plotr"
+      "identifier": "spelling",
+      "name": "spelling",
+      "version": ">= 2.3.2",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=spelling"
     },
     {
       "@type": "SoftwareApplication",
@@ -137,19 +157,6 @@
     },
     "4": {
       "@type": "SoftwareApplication",
-      "identifier": "clipr",
-      "name": "clipr",
-      "version": ">= 0.8.0",
-      "provider": {
-        "@id": "https://cran.r-project.org",
-        "@type": "Organization",
-        "name": "Comprehensive R Archive Network (CRAN)",
-        "url": "https://cran.r-project.org"
-      },
-      "sameAs": "https://CRAN.R-project.org/package=clipr"
-    },
-    "5": {
-      "@type": "SoftwareApplication",
       "identifier": "dplyr",
       "name": "dplyr",
       "version": ">= 1.1.4",
@@ -161,20 +168,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=dplyr"
     },
-    "6": {
-      "@type": "SoftwareApplication",
-      "identifier": "glue",
-      "name": "glue",
-      "version": ">= 1.8.0",
-      "provider": {
-        "@id": "https://cran.r-project.org",
-        "@type": "Organization",
-        "name": "Comprehensive R Archive Network (CRAN)",
-        "url": "https://cran.r-project.org"
-      },
-      "sameAs": "https://CRAN.R-project.org/package=glue"
-    },
-    "7": {
+    "5": {
       "@type": "SoftwareApplication",
       "identifier": "here",
       "name": "here",
@@ -187,7 +181,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=here"
     },
-    "8": {
+    "6": {
       "@type": "SoftwareApplication",
       "identifier": "fs",
       "name": "fs",
@@ -200,7 +194,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=fs"
     },
-    "9": {
+    "7": {
       "@type": "SoftwareApplication",
       "identifier": "lifecycle",
       "name": "lifecycle",
@@ -213,7 +207,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=lifecycle"
     },
-    "10": {
+    "8": {
       "@type": "SoftwareApplication",
       "identifier": "magrittr",
       "name": "magrittr",
@@ -226,7 +220,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=magrittr"
     },
-    "11": {
+    "9": {
       "@type": "SoftwareApplication",
       "identifier": "parsnip",
       "name": "parsnip",
@@ -239,13 +233,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=parsnip"
     },
-    "12": {
-      "@type": "SoftwareApplication",
-      "identifier": "prettycheck",
-      "name": "prettycheck",
-      "sameAs": "https://github.com/danielvartan/prettycheck"
-    },
-    "13": {
+    "10": {
       "@type": "SoftwareApplication",
       "identifier": "quarto",
       "name": "quarto",
@@ -258,13 +246,13 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=quarto"
     },
-    "14": {
+    "11": {
       "@type": "SoftwareApplication",
       "identifier": "rbbt",
       "name": "rbbt",
       "sameAs": "https://github.com/wmoldham/rbbt"
     },
-    "15": {
+    "12": {
       "@type": "SoftwareApplication",
       "identifier": "readr",
       "name": "readr",
@@ -277,7 +265,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=readr"
     },
-    "16": {
+    "13": {
       "@type": "SoftwareApplication",
       "identifier": "rmarkdown",
       "name": "rmarkdown",
@@ -290,26 +278,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=rmarkdown"
     },
-    "17": {
-      "@type": "SoftwareApplication",
-      "identifier": "spelling",
-      "name": "spelling",
-      "version": ">= 2.3.2",
-      "provider": {
-        "@id": "https://cran.r-project.org",
-        "@type": "Organization",
-        "name": "Comprehensive R Archive Network (CRAN)",
-        "url": "https://cran.r-project.org"
-      },
-      "sameAs": "https://CRAN.R-project.org/package=spelling"
-    },
-    "18": {
-      "@type": "SoftwareApplication",
-      "identifier": "stats",
-      "name": "stats",
-      "version": ">= 4.4"
-    },
-    "19": {
+    "14": {
       "@type": "SoftwareApplication",
       "identifier": "stringr",
       "name": "stringr",
@@ -322,7 +291,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=stringr"
     },
-    "20": {
+    "15": {
       "@type": "SoftwareApplication",
       "identifier": "yaml",
       "name": "yaml",
@@ -337,7 +306,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "129.975KB",
+  "fileSize": "114.123KB",
   "citation": [
     {
       "@type": "CreativeWork",
@@ -360,5 +329,5 @@
   "readme": "https://github.com/danielvartan/quartor/blob/main/README.md",
   "contIntegration": ["https://github.com/danielvartan/quartor/actions", "https://app.codecov.io/gh/danielvartan/quartor"],
   "developmentStatus": "https://www.repostatus.org/#active",
-  "keywords": ["computational-notebooks", "latex", "publishing", "quarto", "r", "r-packages", "zotero"]
+  "keywords": ["computational-notebooks", "latex", "publishing", "quarto", "r", "r-packages", "zotero", "utilities"]
 }

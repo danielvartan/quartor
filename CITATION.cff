@@ -77,20 +77,6 @@ references:
   doi: 10.32614/CRAN.package.cli
   version: '>= 3.6.5'
 - type: software
-  title: clipr
-  abstract: 'clipr: Read and Write from the System Clipboard'
-  notes: Imports
-  url: http://matthewlincoln.net/clipr/
-  repository: https://CRAN.R-project.org/package=clipr
-  authors:
-  - family-names: Lincoln
-    given-names: Matthew
-    email: matthew.d.lincoln@gmail.com
-    orcid: https://orcid.org/0000-0002-4387-3384
-  year: '2026'
-  doi: 10.32614/CRAN.package.clipr
-  version: '>= 0.8.0'
-- type: software
   title: dplyr
   abstract: 'dplyr: A Grammar of Data Manipulation'
   notes: Imports
@@ -116,23 +102,6 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.dplyr
   version: '>= 1.1.4'
-- type: software
-  title: glue
-  abstract: 'glue: Interpreted String Literals'
-  notes: Imports
-  url: https://glue.tidyverse.org/
-  repository: https://CRAN.R-project.org/package=glue
-  authors:
-  - family-names: Hester
-    given-names: Jim
-    orcid: https://orcid.org/0000-0002-2739-7082
-  - family-names: Bryan
-    given-names: Jennifer
-    email: jenny@posit.co
-    orcid: https://orcid.org/0000-0002-6983-2759
-  year: '2026'
-  doi: 10.32614/CRAN.package.glue
-  version: '>= 1.8.0'
 - type: software
   title: here
   abstract: 'here: A Simpler Way to Find Your Files'
@@ -215,17 +184,6 @@ references:
   year: '2026'
   doi: 10.32614/CRAN.package.parsnip
   version: '>= 1.4.1'
-- type: software
-  title: prettycheck
-  abstract: 'prettycheck: Pretty assertive programming'
-  notes: Imports
-  url: https://danielvartan.github.io/prettycheck/
-  authors:
-  - family-names: Vartanian
-    given-names: Daniel
-    email: danvartan@gmail.com
-    orcid: https://orcid.org/0000-0001-7782-759X
-  year: '2026'
 - type: software
   title: quarto
   abstract: 'quarto: R Interface to ''Quarto'' Markdown Publishing System'
@@ -322,34 +280,6 @@ references:
   doi: 10.32614/CRAN.package.rmarkdown
   version: '>= 2.30'
 - type: software
-  title: spelling
-  abstract: 'spelling: Tools for Spell Checking in R'
-  notes: Imports
-  url: https://ropensci.r-universe.dev/spelling
-  repository: https://CRAN.R-project.org/package=spelling
-  authors:
-  - family-names: Ooms
-    given-names: Jeroen
-    email: jeroenooms@gmail.com
-    orcid: https://orcid.org/0000-0002-4035-0289
-  - family-names: Hester
-    given-names: Jim
-    email: james.hester@rstudio.com
-  year: '2026'
-  doi: 10.32614/CRAN.package.spelling
-  version: '>= 2.3.2'
-- type: software
-  title: stats
-  abstract: 'R: A Language and Environment for Statistical Computing'
-  notes: Imports
-  authors:
-  - name: R Core Team
-  institution:
-    name: R Foundation for Statistical Computing
-    address: Vienna, Austria
-  year: '2026'
-  version: '>= 4.4'
-- type: software
   title: stringr
   abstract: 'stringr: Simple, Consistent Wrappers for Common String Operations'
   notes: Imports
@@ -398,6 +328,20 @@ references:
   doi: 10.32614/CRAN.package.bslib
   version: '>= 0.9.0'
 - type: software
+  title: brandr
+  abstract: 'brandr: Brand Identity Management Using brand.yml Standard'
+  notes: Suggests
+  url: https://danielvartan.github.io/brandr/
+  repository: https://CRAN.R-project.org/package=brandr
+  authors:
+  - family-names: Vartanian
+    given-names: Daniel
+    email: danvartan@gmail.com
+    orcid: https://orcid.org/0000-0001-7782-759X
+  year: '2026'
+  doi: 10.32614/CRAN.package.brandr
+  version: '>= 0.1.0'
+- type: software
   title: covr
   abstract: 'covr: Test Coverage for Packages'
   notes: Suggests
@@ -425,16 +369,22 @@ references:
   doi: 10.32614/CRAN.package.knitr
   version: '>= 1.51'
 - type: software
-  title: plotr
-  abstract: 'plotr: Plots Made Easy'
+  title: spelling
+  abstract: 'spelling: Tools for Spell Checking in R'
   notes: Suggests
-  url: https://danielvartan.github.io/plotr/
+  url: https://ropensci.r-universe.dev/spelling
+  repository: https://CRAN.R-project.org/package=spelling
   authors:
-  - family-names: Vartanian
-    given-names: Daniel
-    email: danvartan@gmail.com
-    orcid: https://orcid.org/0000-0001-7782-759X
+  - family-names: Ooms
+    given-names: Jeroen
+    email: jeroenooms@gmail.com
+    orcid: https://orcid.org/0000-0002-4035-0289
+  - family-names: Hester
+    given-names: Jim
+    email: james.hester@rstudio.com
   year: '2026'
+  doi: 10.32614/CRAN.package.spelling
+  version: '>= 2.3.2'
 - type: software
   title: testthat
   abstract: 'testthat: Unit Testing for R'

@@ -21,21 +21,16 @@ Depends:
 Imports:
     checkmate (>= 2.3.3),
     cli (>= 3.6.5),
-    clipr (>= 0.8.0),
     dplyr (>= 1.1.4),
-    glue (>= 1.8.0),
     here (>= 1.0.2),
     fs (>= 1.6.6),
     lifecycle (>= 1.0.5),
     magrittr (>= 2.0.4),
     parsnip (>= 1.4.1),
-    prettycheck,
     quarto (>= 1.5.1),
     rbbt,
     readr (>= 2.1.6),
     rmarkdown (>= 2.30),
-    spelling (>= 2.3.2),
-    stats (>= 4.4),
     stringr (>= 1.6.0),
     yaml (>= 2.3.12)
 Suggests:
@@ -43,11 +38,9 @@ Suggests:
     brandr (>= 0.1.0),
     covr (>= 3.6.5),
     knitr (>= 1.51),
-    plotr,
+    spelling (>= 2.3.2),
     testthat (>= 3.3.2)
 Remotes:
-    github::danielvartan/plotr,
-    github::danielvartan/prettycheck,
     github::wmoldham/rbbt
 Config/testthat/edition: 3
 Encoding: UTF-8
