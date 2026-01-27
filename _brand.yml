@@ -1,7 +1,7 @@
 meta:
   name:
     short: "quartor"
-    long: "quartor: Tools for the Quarto publishing system"
+    full: "quartor: Tools for the Quarto publishing system"
   link:
     home: https://danielvartan.github.io/quartor
     github: https://github.com/danielvartan/quartor

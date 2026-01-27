@@ -84,6 +84,7 @@
     "pkgdown",
     "qpdf",
     "quantiles",
+    "quartabs",
     "quartor",
     "ragg",
     "rbbt",

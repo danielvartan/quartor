@@ -36,6 +36,7 @@ Imports:
 Suggests:
     bslib (>= 0.9.0),
     brandr (>= 0.1.0),
+    brand.yml (>= 0.1.0),
     covr (>= 3.6.5),
     knitr (>= 1.51),
     spelling (>= 2.3.2),

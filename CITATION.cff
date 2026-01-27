@@ -342,6 +342,20 @@ references:
   doi: 10.32614/CRAN.package.brandr
   version: '>= 0.1.0'
 - type: software
+  title: brand.yml
+  abstract: 'brand.yml: Unified Branding with a Simple YAML File'
+  notes: Suggests
+  url: https://posit-dev.github.io/brand-yml/pkg/r/
+  repository: https://CRAN.R-project.org/package=brand.yml
+  authors:
+  - family-names: Aden-Buie
+    given-names: Garrick
+    email: garrick@posit.co
+    orcid: https://orcid.org/0000-0002-7111-0077
+  year: '2026'
+  doi: 10.32614/CRAN.package.brand.yml
+  version: '>= 0.1.0'
+- type: software
   title: covr
   abstract: 'covr: Test Coverage for Packages'
   notes: Suggests

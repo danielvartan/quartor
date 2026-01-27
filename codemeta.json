@@ -71,6 +71,19 @@
     },
     {
       "@type": "SoftwareApplication",
+      "identifier": "brand.yml",
+      "name": "brand.yml",
+      "version": ">= 0.1.0",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=brand.yml"
+    },
+    {
+      "@type": "SoftwareApplication",
       "identifier": "covr",
       "name": "covr",
       "version": ">= 3.6.5",
@@ -306,7 +319,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "114.123KB",
+  "fileSize": "114.341KB",
   "citation": [
     {
       "@type": "CreativeWork",
